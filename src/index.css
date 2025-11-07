@@ -50,14 +50,6 @@
     --sidebar-ring: oklch(0.705 0.015 286.067);
 }
 
-body {
-    margin: 0;
-    display: flex;
-    place-items: center;
-    min-width: 320px;
-    min-height: 100vh;
-}
-
 h1 {
     font-size: 3.2em;
     line-height: 1.1;
@@ -151,5 +143,15 @@ h1 {
     }
     body {
         @apply bg-background text-foreground;
+    }
+}
+
+@layer components {
+    .container {
+        @apply w-full max-w-3xl mx-auto max-h-screen px-10;
+    }
+
+    .title {
+        @apply font-medium text-lg mb-2 text-center;
     }
 }
